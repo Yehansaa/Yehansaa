@@ -1,6 +1,6 @@
 # Yehansa Withananchchi
 
-`Full-Stack Developer • AI Engineer • Problem Solver`
+`Full-Stack Developer • Problem Solver`
 
 I’m a Computer Science undergraduate passionate about building real-world applications.  
 I enjoy transforming ideas into scalable, user-centered products with a focus on full-stack development, UI/UX design, and effective project management.
